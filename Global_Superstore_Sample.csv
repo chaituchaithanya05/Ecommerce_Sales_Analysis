@@ -1,0 +1,501 @@
+Order ID,Order Date,Customer Name,Region,Category,Sub-Category,Sales,Profit,Quantity
+ORD-1000,2021-01-01,John Mathew,West,Furniture,Tables,3692.25,1469.34,5
+ORD-1001,2021-01-02,Priya Sharma,South,Office Supplies,Binders,744.68,1374.78,5
+ORD-1002,2021-01-03,Sneha Patel,South,Technology,Phones,3607.54,-413.65,1
+ORD-1003,2021-01-04,Priya Sharma,East,Office Supplies,Binders,4554.26,-170.37,9
+ORD-1004,2021-01-05,Priya Sharma,West,Furniture,Accessories,980.45,-236.54,7
+ORD-1005,2021-01-06,Ravi Kumar,East,Technology,Binders,1263.96,951.96,8
+ORD-1006,2021-01-07,Sneha Patel,Central,Technology,Chairs,4859.84,1135.57,9
+ORD-1007,2021-01-08,Sneha Patel,Central,Furniture,Phones,986.79,-72.98,6
+ORD-1008,2021-01-09,Sneha Patel,East,Furniture,Chairs,4286.49,511.71,5
+ORD-1009,2021-01-10,Priya Sharma,South,Furniture,Chairs,2512.16,1181.41,6
+ORD-1010,2021-01-11,John Mathew,South,Office Supplies,Accessories,1311.43,965.6,2
+ORD-1011,2021-01-12,Sneha Patel,East,Office Supplies,Phones,4366.67,584.47,4
+ORD-1012,2021-01-13,Priya Sharma,East,Technology,Phones,2282.0,680.7,3
+ORD-1013,2021-01-14,Ravi Kumar,Central,Furniture,Phones,2622.61,516.72,7
+ORD-1014,2021-01-15,John Mathew,South,Technology,Phones,1860.24,95.1,9
+ORD-1015,2021-01-16,Ravi Kumar,East,Technology,Phones,3005.46,630.04,5
+ORD-1016,2021-01-17,John Mathew,Central,Technology,Accessories,901.27,877.77,6
+ORD-1017,2021-01-18,Priya Sharma,South,Technology,Binders,2016.3,1246.65,2
+ORD-1018,2021-01-19,Akhil Reddy,West,Furniture,Chairs,4850.12,772.58,3
+ORD-1019,2021-01-20,John Mathew,Central,Technology,Phones,1364.85,1022.24,3
+ORD-1020,2021-01-21,Ravi Kumar,South,Furniture,Binders,3318.01,-179.86,9
+ORD-1021,2021-01-22,Priya Sharma,South,Furniture,Binders,1693.43,423.11,7
+ORD-1022,2021-01-23,John Mathew,Central,Office Supplies,Chairs,3890.02,-481.34,8
+ORD-1023,2021-01-24,Akhil Reddy,West,Furniture,Accessories,741.28,-6.64,9
+ORD-1024,2021-01-25,Akhil Reddy,Central,Office Supplies,Tables,4852.12,952.92,6
+ORD-1025,2021-01-26,Sneha Patel,South,Furniture,Tables,2323.57,1483.62,4
+ORD-1026,2021-01-27,Sneha Patel,East,Furniture,Binders,1256.65,-301.64,1
+ORD-1027,2021-01-28,Ravi Kumar,East,Furniture,Chairs,460.13,302.99,8
+ORD-1028,2021-01-29,John Mathew,Central,Office Supplies,Tables,931.81,1100.14,7
+ORD-1029,2021-01-30,John Mathew,South,Office Supplies,Binders,2646.89,-91.93,2
+ORD-1030,2021-01-31,Sneha Patel,East,Technology,Accessories,1751.32,610.17,8
+ORD-1031,2021-02-01,John Mathew,South,Office Supplies,Tables,4161.53,966.14,5
+ORD-1032,2021-02-02,John Mathew,Central,Office Supplies,Binders,2211.35,731.97,7
+ORD-1033,2021-02-03,Akhil Reddy,East,Office Supplies,Binders,1318.7,-123.95,4
+ORD-1034,2021-02-04,Sneha Patel,South,Office Supplies,Phones,3124.01,210.77,5
+ORD-1035,2021-02-05,Priya Sharma,East,Technology,Accessories,3563.21,1067.58,8
+ORD-1036,2021-02-06,Sneha Patel,Central,Office Supplies,Phones,918.51,608.45,1
+ORD-1037,2021-02-07,Priya Sharma,South,Furniture,Chairs,921.33,-489.54,1
+ORD-1038,2021-02-08,Akhil Reddy,East,Furniture,Phones,279.69,1021.98,4
+ORD-1039,2021-02-09,Ravi Kumar,Central,Office Supplies,Phones,3708.37,-429.38,3
+ORD-1040,2021-02-10,John Mathew,East,Office Supplies,Tables,3352.64,991.47,2
+ORD-1041,2021-02-11,Akhil Reddy,East,Furniture,Binders,2425.69,-95.04,3
+ORD-1042,2021-02-12,John Mathew,West,Furniture,Accessories,4236.44,1416.15,1
+ORD-1043,2021-02-13,Ravi Kumar,West,Technology,Phones,4047.78,235.88,1
+ORD-1044,2021-02-14,Ravi Kumar,Central,Furniture,Accessories,2968.24,153.86,6
+ORD-1045,2021-02-15,Akhil Reddy,West,Furniture,Phones,4354.53,-202.22,5
+ORD-1046,2021-02-16,Ravi Kumar,Central,Office Supplies,Chairs,1108.62,111.21,8
+ORD-1047,2021-02-17,Priya Sharma,West,Furniture,Phones,648.41,1253.3,2
+ORD-1048,2021-02-18,Ravi Kumar,East,Technology,Tables,1421.77,1492.67,4
+ORD-1049,2021-02-19,John Mathew,Central,Furniture,Binders,379.73,236.62,8
+ORD-1050,2021-02-20,John Mathew,Central,Office Supplies,Chairs,2702.73,397.22,6
+ORD-1051,2021-02-21,John Mathew,East,Office Supplies,Phones,4689.37,944.14,1
+ORD-1052,2021-02-22,John Mathew,Central,Furniture,Accessories,292.78,1272.39,4
+ORD-1053,2021-02-23,Priya Sharma,Central,Office Supplies,Chairs,698.34,686.09,1
+ORD-1054,2021-02-24,Sneha Patel,West,Technology,Chairs,2315.78,283.05,2
+ORD-1055,2021-02-25,Akhil Reddy,Central,Technology,Phones,4675.99,325.24,5
+ORD-1056,2021-02-26,John Mathew,South,Furniture,Chairs,1649.16,891.24,8
+ORD-1057,2021-02-27,Ravi Kumar,East,Furniture,Accessories,2585.45,-493.56,8
+ORD-1058,2021-02-28,John Mathew,West,Furniture,Chairs,303.71,739.18,3
+ORD-1059,2021-03-01,Ravi Kumar,West,Office Supplies,Accessories,826.88,210.99,4
+ORD-1060,2021-03-02,Ravi Kumar,South,Technology,Phones,4934.49,1088.39,6
+ORD-1061,2021-03-03,John Mathew,East,Technology,Binders,4829.08,-314.02,3
+ORD-1062,2021-03-04,Priya Sharma,East,Office Supplies,Chairs,124.21,676.4,2
+ORD-1063,2021-03-05,Ravi Kumar,West,Technology,Binders,4763.88,461.95,6
+ORD-1064,2021-03-06,Ravi Kumar,Central,Furniture,Accessories,3231.69,784.65,5
+ORD-1065,2021-03-07,John Mathew,West,Furniture,Chairs,4352.8,-370.29,5
+ORD-1066,2021-03-08,Ravi Kumar,East,Furniture,Tables,2328.23,659.97,5
+ORD-1067,2021-03-09,Ravi Kumar,South,Technology,Binders,2626.42,622.97,5
+ORD-1068,2021-03-10,John Mathew,West,Furniture,Chairs,2495.35,621.32,3
+ORD-1069,2021-03-11,John Mathew,East,Office Supplies,Binders,3367.63,706.98,7
+ORD-1070,2021-03-12,Akhil Reddy,West,Office Supplies,Chairs,784.29,852.94,6
+ORD-1071,2021-03-13,Priya Sharma,Central,Technology,Phones,246.87,1109.98,4
+ORD-1072,2021-03-14,Priya Sharma,West,Office Supplies,Binders,1608.86,39.64,2
+ORD-1073,2021-03-15,Ravi Kumar,West,Office Supplies,Tables,3552.94,1150.1,9
+ORD-1074,2021-03-16,Priya Sharma,East,Technology,Tables,1089.08,496.51,1
+ORD-1075,2021-03-17,Ravi Kumar,East,Furniture,Accessories,3399.82,-345.88,4
+ORD-1076,2021-03-18,Akhil Reddy,East,Furniture,Chairs,4852.57,-382.9,1
+ORD-1077,2021-03-19,John Mathew,West,Furniture,Binders,560.11,168.48,6
+ORD-1078,2021-03-20,John Mathew,Central,Technology,Accessories,3395.75,1069.79,4
+ORD-1079,2021-03-21,John Mathew,South,Office Supplies,Binders,2274.38,915.36,5
+ORD-1080,2021-03-22,Priya Sharma,South,Furniture,Chairs,4353.9,1077.23,5
+ORD-1081,2021-03-23,Akhil Reddy,East,Furniture,Tables,968.03,534.54,9
+ORD-1082,2021-03-24,Priya Sharma,East,Technology,Phones,3493.87,380.4,1
+ORD-1083,2021-03-25,Priya Sharma,West,Furniture,Tables,4206.76,-205.09,2
+ORD-1084,2021-03-26,Akhil Reddy,South,Technology,Accessories,4728.61,156.39,6
+ORD-1085,2021-03-27,Akhil Reddy,East,Office Supplies,Phones,3447.92,368.04,5
+ORD-1086,2021-03-28,Akhil Reddy,Central,Technology,Accessories,2536.16,-322.8,7
+ORD-1087,2021-03-29,Akhil Reddy,Central,Technology,Chairs,3127.45,-58.78,3
+ORD-1088,2021-03-30,John Mathew,East,Technology,Phones,4357.63,696.45,3
+ORD-1089,2021-03-31,Sneha Patel,East,Technology,Accessories,2895.99,971.33,2
+ORD-1090,2021-04-01,Sneha Patel,South,Office Supplies,Chairs,248.9,1496.7,3
+ORD-1091,2021-04-02,Akhil Reddy,South,Office Supplies,Tables,4661.65,1366.23,1
+ORD-1092,2021-04-03,Sneha Patel,West,Furniture,Chairs,3478.68,785.13,5
+ORD-1093,2021-04-04,Sneha Patel,South,Office Supplies,Binders,3414.92,342.5,5
+ORD-1094,2021-04-05,Akhil Reddy,Central,Office Supplies,Chairs,1156.81,772.35,7
+ORD-1095,2021-04-06,Sneha Patel,Central,Furniture,Chairs,3328.54,1071.3,4
+ORD-1096,2021-04-07,Priya Sharma,East,Office Supplies,Binders,2029.94,-263.33,3
+ORD-1097,2021-04-08,Ravi Kumar,South,Technology,Accessories,3291.04,319.81,1
+ORD-1098,2021-04-09,Ravi Kumar,West,Technology,Accessories,622.31,1179.6,8
+ORD-1099,2021-04-10,Akhil Reddy,Central,Furniture,Chairs,3323.44,267.67,3
+ORD-1100,2021-04-11,John Mathew,Central,Furniture,Binders,4997.13,643.74,2
+ORD-1101,2021-04-12,Akhil Reddy,West,Furniture,Binders,336.24,675.54,4
+ORD-1102,2021-04-13,John Mathew,West,Technology,Tables,4888.15,-131.05,3
+ORD-1103,2021-04-14,Ravi Kumar,Central,Office Supplies,Accessories,2093.85,224.47,1
+ORD-1104,2021-04-15,Akhil Reddy,Central,Technology,Phones,4366.69,169.02,3
+ORD-1105,2021-04-16,Priya Sharma,West,Furniture,Accessories,3933.69,-447.61,2
+ORD-1106,2021-04-17,Sneha Patel,Central,Office Supplies,Accessories,2878.38,-451.62,8
+ORD-1107,2021-04-18,John Mathew,East,Office Supplies,Tables,3718.4,1163.39,6
+ORD-1108,2021-04-19,Sneha Patel,East,Technology,Phones,4404.73,46.14,9
+ORD-1109,2021-04-20,Sneha Patel,West,Furniture,Tables,2080.29,536.16,8
+ORD-1110,2021-04-21,Akhil Reddy,South,Technology,Phones,1702.46,97.45,3
+ORD-1111,2021-04-22,Sneha Patel,West,Office Supplies,Chairs,3371.21,1381.36,5
+ORD-1112,2021-04-23,Priya Sharma,West,Technology,Phones,4058.45,18.59,7
+ORD-1113,2021-04-24,Sneha Patel,South,Technology,Tables,3835.2,359.31,5
+ORD-1114,2021-04-25,Akhil Reddy,South,Furniture,Accessories,4009.29,1245.46,8
+ORD-1115,2021-04-26,Priya Sharma,South,Furniture,Phones,2234.36,1183.87,5
+ORD-1116,2021-04-27,Ravi Kumar,East,Office Supplies,Phones,4107.39,-127.8,1
+ORD-1117,2021-04-28,Sneha Patel,Central,Technology,Binders,689.02,1105.29,5
+ORD-1118,2021-04-29,Akhil Reddy,East,Technology,Accessories,2768.0,416.37,4
+ORD-1119,2021-04-30,Ravi Kumar,Central,Technology,Chairs,128.22,465.94,6
+ORD-1120,2021-05-01,Ravi Kumar,East,Office Supplies,Tables,1690.47,-233.04,3
+ORD-1121,2021-05-02,John Mathew,Central,Office Supplies,Chairs,1895.66,-338.8,5
+ORD-1122,2021-05-03,Priya Sharma,East,Furniture,Accessories,2041.25,955.88,2
+ORD-1123,2021-05-04,Sneha Patel,South,Furniture,Phones,3507.79,492.92,6
+ORD-1124,2021-05-05,Akhil Reddy,West,Furniture,Phones,2003.93,373.7,6
+ORD-1125,2021-05-06,John Mathew,East,Technology,Accessories,2298.6,959.02,5
+ORD-1126,2021-05-07,Priya Sharma,Central,Technology,Phones,1263.97,1031.03,6
+ORD-1127,2021-05-08,John Mathew,South,Furniture,Phones,1928.93,-182.18,7
+ORD-1128,2021-05-09,Priya Sharma,East,Technology,Phones,1213.62,720.45,5
+ORD-1129,2021-05-10,Priya Sharma,East,Furniture,Tables,458.66,-229.29,1
+ORD-1130,2021-05-11,Sneha Patel,South,Office Supplies,Tables,3056.9,1002.75,8
+ORD-1131,2021-05-12,Priya Sharma,East,Furniture,Binders,3374.24,813.91,4
+ORD-1132,2021-05-13,John Mathew,West,Office Supplies,Chairs,3135.5,1413.23,9
+ORD-1133,2021-05-14,Priya Sharma,East,Technology,Accessories,2371.12,-362.08,6
+ORD-1134,2021-05-15,Sneha Patel,West,Furniture,Accessories,1960.95,-385.89,1
+ORD-1135,2021-05-16,Sneha Patel,West,Technology,Accessories,4330.33,64.37,3
+ORD-1136,2021-05-17,John Mathew,South,Office Supplies,Binders,2643.5,23.41,3
+ORD-1137,2021-05-18,Ravi Kumar,East,Office Supplies,Tables,2447.99,-6.04,4
+ORD-1138,2021-05-19,Ravi Kumar,South,Office Supplies,Binders,225.65,1312.51,6
+ORD-1139,2021-05-20,Priya Sharma,East,Technology,Accessories,1772.11,-0.91,7
+ORD-1140,2021-05-21,Akhil Reddy,East,Technology,Chairs,1962.96,43.9,4
+ORD-1141,2021-05-22,Priya Sharma,Central,Technology,Phones,2054.23,1018.8,6
+ORD-1142,2021-05-23,John Mathew,East,Technology,Tables,2942.84,399.48,1
+ORD-1143,2021-05-24,John Mathew,South,Office Supplies,Tables,2714.65,1053.42,8
+ORD-1144,2021-05-25,John Mathew,West,Office Supplies,Binders,3078.73,-369.27,7
+ORD-1145,2021-05-26,John Mathew,East,Furniture,Tables,3847.93,475.14,9
+ORD-1146,2021-05-27,John Mathew,Central,Furniture,Accessories,4083.63,-432.77,3
+ORD-1147,2021-05-28,Sneha Patel,South,Technology,Accessories,3618.8,-374.69,2
+ORD-1148,2021-05-29,Ravi Kumar,East,Office Supplies,Binders,4782.07,1312.87,1
+ORD-1149,2021-05-30,John Mathew,South,Office Supplies,Accessories,189.34,-221.51,3
+ORD-1150,2021-05-31,Akhil Reddy,Central,Office Supplies,Chairs,1059.31,564.84,5
+ORD-1151,2021-06-01,Akhil Reddy,Central,Furniture,Binders,137.06,322.19,2
+ORD-1152,2021-06-02,Akhil Reddy,South,Furniture,Chairs,3272.63,194.69,3
+ORD-1153,2021-06-03,Akhil Reddy,East,Office Supplies,Phones,4500.35,1299.67,4
+ORD-1154,2021-06-04,Sneha Patel,West,Office Supplies,Chairs,1293.06,-456.35,7
+ORD-1155,2021-06-05,Akhil Reddy,Central,Office Supplies,Phones,4642.47,827.58,3
+ORD-1156,2021-06-06,John Mathew,East,Furniture,Phones,395.31,1426.79,9
+ORD-1157,2021-06-07,Priya Sharma,East,Office Supplies,Chairs,4678.74,620.34,8
+ORD-1158,2021-06-08,Akhil Reddy,West,Office Supplies,Binders,1822.95,1373.64,4
+ORD-1159,2021-06-09,Sneha Patel,Central,Technology,Accessories,596.96,-395.48,1
+ORD-1160,2021-06-10,Sneha Patel,Central,Technology,Accessories,2480.77,337.59,1
+ORD-1161,2021-06-11,Akhil Reddy,East,Furniture,Phones,1358.21,20.32,1
+ORD-1162,2021-06-12,Priya Sharma,East,Office Supplies,Phones,1495.88,961.64,1
+ORD-1163,2021-06-13,Akhil Reddy,West,Office Supplies,Binders,1605.72,1462.59,8
+ORD-1164,2021-06-14,Sneha Patel,West,Technology,Tables,4034.83,13.06,3
+ORD-1165,2021-06-15,Ravi Kumar,Central,Furniture,Chairs,2741.89,808.35,6
+ORD-1166,2021-06-16,John Mathew,South,Technology,Phones,1625.41,-103.8,3
+ORD-1167,2021-06-17,Sneha Patel,Central,Technology,Accessories,3090.64,630.66,5
+ORD-1168,2021-06-18,Akhil Reddy,East,Technology,Binders,3609.14,427.86,7
+ORD-1169,2021-06-19,John Mathew,Central,Technology,Chairs,1435.86,1444.01,2
+ORD-1170,2021-06-20,Akhil Reddy,South,Office Supplies,Binders,2126.39,717.05,6
+ORD-1171,2021-06-21,Akhil Reddy,West,Office Supplies,Chairs,697.24,199.01,6
+ORD-1172,2021-06-22,Ravi Kumar,South,Technology,Chairs,987.63,-271.81,3
+ORD-1173,2021-06-23,John Mathew,South,Furniture,Phones,3437.48,-197.51,6
+ORD-1174,2021-06-24,John Mathew,South,Furniture,Binders,989.05,-49.37,5
+ORD-1175,2021-06-25,Ravi Kumar,West,Furniture,Binders,2673.3,1.93,2
+ORD-1176,2021-06-26,Sneha Patel,South,Furniture,Accessories,3574.33,1201.23,9
+ORD-1177,2021-06-27,Akhil Reddy,South,Technology,Accessories,623.7,622.45,8
+ORD-1178,2021-06-28,Priya Sharma,South,Office Supplies,Phones,2879.83,546.78,3
+ORD-1179,2021-06-29,Akhil Reddy,East,Furniture,Phones,1357.16,-270.46,8
+ORD-1180,2021-06-30,Akhil Reddy,South,Technology,Tables,4818.34,1220.28,9
+ORD-1181,2021-07-01,Sneha Patel,West,Furniture,Accessories,2469.37,945.63,3
+ORD-1182,2021-07-02,Akhil Reddy,South,Furniture,Chairs,4049.36,-364.66,3
+ORD-1183,2021-07-03,Ravi Kumar,South,Technology,Binders,2796.11,915.67,2
+ORD-1184,2021-07-04,Ravi Kumar,West,Office Supplies,Phones,312.72,587.08,8
+ORD-1185,2021-07-05,John Mathew,South,Office Supplies,Binders,3202.44,-336.55,1
+ORD-1186,2021-07-06,Priya Sharma,West,Technology,Binders,4761.88,416.6,8
+ORD-1187,2021-07-07,Akhil Reddy,South,Office Supplies,Tables,3047.9,469.39,7
+ORD-1188,2021-07-08,Akhil Reddy,West,Technology,Accessories,4114.03,-168.45,7
+ORD-1189,2021-07-09,Sneha Patel,South,Technology,Phones,4432.61,1391.4,3
+ORD-1190,2021-07-10,Ravi Kumar,South,Technology,Binders,1217.59,1199.95,1
+ORD-1191,2021-07-11,Priya Sharma,East,Office Supplies,Phones,1139.02,838.04,4
+ORD-1192,2021-07-12,John Mathew,East,Technology,Chairs,3093.81,424.59,9
+ORD-1193,2021-07-13,Ravi Kumar,South,Furniture,Tables,2114.04,323.53,5
+ORD-1194,2021-07-14,John Mathew,South,Office Supplies,Chairs,4215.32,801.95,1
+ORD-1195,2021-07-15,Sneha Patel,Central,Office Supplies,Phones,4510.11,590.86,5
+ORD-1196,2021-07-16,Sneha Patel,West,Office Supplies,Phones,1831.76,-375.45,8
+ORD-1197,2021-07-17,Akhil Reddy,Central,Office Supplies,Accessories,1260.67,525.01,8
+ORD-1198,2021-07-18,Priya Sharma,East,Furniture,Binders,3924.58,1112.81,5
+ORD-1199,2021-07-19,John Mathew,East,Office Supplies,Binders,1446.55,418.48,9
+ORD-1200,2021-07-20,Ravi Kumar,East,Office Supplies,Chairs,4130.81,-396.09,1
+ORD-1201,2021-07-21,Sneha Patel,East,Technology,Tables,2176.32,1072.56,4
+ORD-1202,2021-07-22,Akhil Reddy,South,Office Supplies,Binders,3370.99,-97.27,3
+ORD-1203,2021-07-23,Akhil Reddy,East,Furniture,Accessories,568.12,17.24,2
+ORD-1204,2021-07-24,John Mathew,South,Furniture,Chairs,3156.91,-170.59,8
+ORD-1205,2021-07-25,Sneha Patel,South,Furniture,Chairs,2313.66,160.43,7
+ORD-1206,2021-07-26,Priya Sharma,East,Furniture,Accessories,2974.38,1013.5,9
+ORD-1207,2021-07-27,Sneha Patel,East,Office Supplies,Tables,923.27,538.77,2
+ORD-1208,2021-07-28,John Mathew,West,Office Supplies,Accessories,3710.68,-90.24,4
+ORD-1209,2021-07-29,John Mathew,Central,Furniture,Tables,4327.71,1255.66,6
+ORD-1210,2021-07-30,Sneha Patel,East,Furniture,Accessories,1162.03,1259.16,3
+ORD-1211,2021-07-31,John Mathew,West,Office Supplies,Accessories,569.0,1241.16,8
+ORD-1212,2021-08-01,Sneha Patel,West,Furniture,Phones,215.83,-22.41,3
+ORD-1213,2021-08-02,Ravi Kumar,Central,Technology,Chairs,3245.66,402.48,2
+ORD-1214,2021-08-03,Sneha Patel,South,Furniture,Accessories,3074.76,1469.98,3
+ORD-1215,2021-08-04,Sneha Patel,East,Furniture,Accessories,2778.82,1044.02,6
+ORD-1216,2021-08-05,John Mathew,Central,Technology,Binders,1236.54,-445.67,2
+ORD-1217,2021-08-06,John Mathew,East,Technology,Chairs,2015.44,-369.59,8
+ORD-1218,2021-08-07,Akhil Reddy,West,Office Supplies,Binders,3012.93,427.86,1
+ORD-1219,2021-08-08,Akhil Reddy,West,Office Supplies,Chairs,2534.16,1318.44,7
+ORD-1220,2021-08-09,Ravi Kumar,South,Technology,Binders,4940.15,577.4,2
+ORD-1221,2021-08-10,Akhil Reddy,West,Technology,Accessories,768.55,495.63,6
+ORD-1222,2021-08-11,Sneha Patel,West,Office Supplies,Accessories,3506.21,-289.05,2
+ORD-1223,2021-08-12,John Mathew,Central,Furniture,Phones,2081.16,813.56,2
+ORD-1224,2021-08-13,Akhil Reddy,East,Technology,Binders,2198.18,1144.21,8
+ORD-1225,2021-08-14,Akhil Reddy,East,Office Supplies,Tables,3616.23,260.84,2
+ORD-1226,2021-08-15,Ravi Kumar,Central,Furniture,Phones,3492.94,1051.22,7
+ORD-1227,2021-08-16,Ravi Kumar,South,Technology,Binders,4957.15,1428.95,3
+ORD-1228,2021-08-17,Sneha Patel,East,Furniture,Binders,729.13,-92.47,8
+ORD-1229,2021-08-18,John Mathew,West,Office Supplies,Phones,610.14,546.66,7
+ORD-1230,2021-08-19,Ravi Kumar,East,Technology,Accessories,3649.26,74.28,8
+ORD-1231,2021-08-20,Akhil Reddy,West,Furniture,Binders,2934.1,1085.71,7
+ORD-1232,2021-08-21,John Mathew,South,Technology,Accessories,1443.39,655.19,6
+ORD-1233,2021-08-22,John Mathew,Central,Furniture,Phones,489.15,769.16,7
+ORD-1234,2021-08-23,Akhil Reddy,East,Office Supplies,Accessories,519.73,1095.83,5
+ORD-1235,2021-08-24,Ravi Kumar,Central,Office Supplies,Chairs,4481.54,291.94,7
+ORD-1236,2021-08-25,Akhil Reddy,East,Technology,Tables,1040.15,1330.18,1
+ORD-1237,2021-08-26,John Mathew,West,Furniture,Binders,1684.52,566.06,1
+ORD-1238,2021-08-27,Priya Sharma,Central,Technology,Tables,1210.62,-184.09,9
+ORD-1239,2021-08-28,Priya Sharma,East,Technology,Accessories,1839.48,891.8,5
+ORD-1240,2021-08-29,Sneha Patel,West,Furniture,Binders,440.18,1086.52,5
+ORD-1241,2021-08-30,Akhil Reddy,Central,Furniture,Accessories,2643.39,133.52,3
+ORD-1242,2021-08-31,Akhil Reddy,Central,Furniture,Chairs,431.3,1214.36,5
+ORD-1243,2021-09-01,Sneha Patel,East,Office Supplies,Phones,4021.75,1312.29,3
+ORD-1244,2021-09-02,Sneha Patel,East,Technology,Binders,1245.19,53.81,9
+ORD-1245,2021-09-03,Sneha Patel,East,Technology,Chairs,2746.06,1467.04,9
+ORD-1246,2021-09-04,John Mathew,West,Office Supplies,Chairs,4412.39,-218.58,6
+ORD-1247,2021-09-05,Akhil Reddy,East,Furniture,Binders,3289.3,-95.97,1
+ORD-1248,2021-09-06,John Mathew,Central,Office Supplies,Accessories,2711.49,-131.55,7
+ORD-1249,2021-09-07,Sneha Patel,Central,Office Supplies,Chairs,1689.24,1287.98,7
+ORD-1250,2021-09-08,Akhil Reddy,East,Office Supplies,Tables,1731.71,808.59,4
+ORD-1251,2021-09-09,John Mathew,East,Technology,Chairs,3380.49,-195.79,8
+ORD-1252,2021-09-10,John Mathew,South,Office Supplies,Accessories,4971.28,380.65,6
+ORD-1253,2021-09-11,Sneha Patel,Central,Technology,Accessories,3343.01,730.6,4
+ORD-1254,2021-09-12,Akhil Reddy,West,Technology,Tables,2833.14,-333.07,4
+ORD-1255,2021-09-13,Sneha Patel,South,Technology,Chairs,3680.19,1264.83,2
+ORD-1256,2021-09-14,Akhil Reddy,East,Furniture,Accessories,2379.51,1107.21,2
+ORD-1257,2021-09-15,Priya Sharma,East,Technology,Binders,394.7,510.41,4
+ORD-1258,2021-09-16,Ravi Kumar,Central,Technology,Phones,2855.25,1434.25,5
+ORD-1259,2021-09-17,Ravi Kumar,East,Furniture,Phones,4792.36,335.52,8
+ORD-1260,2021-09-18,Ravi Kumar,West,Technology,Phones,958.98,1468.22,6
+ORD-1261,2021-09-19,Sneha Patel,Central,Office Supplies,Chairs,3481.02,835.84,4
+ORD-1262,2021-09-20,Priya Sharma,East,Office Supplies,Tables,1084.58,769.34,7
+ORD-1263,2021-09-21,Akhil Reddy,Central,Technology,Accessories,2725.56,-168.09,8
+ORD-1264,2021-09-22,John Mathew,East,Furniture,Binders,573.71,1263.86,2
+ORD-1265,2021-09-23,Akhil Reddy,East,Office Supplies,Binders,2306.82,354.98,7
+ORD-1266,2021-09-24,John Mathew,East,Furniture,Chairs,3805.2,-175.53,2
+ORD-1267,2021-09-25,Akhil Reddy,West,Furniture,Phones,1803.1,-474.78,2
+ORD-1268,2021-09-26,Priya Sharma,West,Office Supplies,Chairs,3358.07,619.51,8
+ORD-1269,2021-09-27,John Mathew,Central,Furniture,Tables,3997.7,554.8,2
+ORD-1270,2021-09-28,Sneha Patel,East,Office Supplies,Tables,4643.17,938.71,9
+ORD-1271,2021-09-29,Akhil Reddy,East,Furniture,Accessories,1249.75,1280.52,1
+ORD-1272,2021-09-30,Akhil Reddy,West,Office Supplies,Accessories,2056.65,-341.19,9
+ORD-1273,2021-10-01,John Mathew,East,Technology,Tables,846.84,962.99,1
+ORD-1274,2021-10-02,Sneha Patel,West,Office Supplies,Tables,4963.17,-125.18,2
+ORD-1275,2021-10-03,Sneha Patel,East,Office Supplies,Tables,4642.3,1216.35,6
+ORD-1276,2021-10-04,Priya Sharma,Central,Office Supplies,Chairs,2745.79,1138.13,6
+ORD-1277,2021-10-05,Sneha Patel,East,Office Supplies,Tables,4225.96,581.59,1
+ORD-1278,2021-10-06,Sneha Patel,East,Furniture,Binders,2652.69,920.49,7
+ORD-1279,2021-10-07,Sneha Patel,South,Technology,Phones,3155.57,128.7,8
+ORD-1280,2021-10-08,Ravi Kumar,West,Office Supplies,Tables,536.71,442.34,2
+ORD-1281,2021-10-09,Priya Sharma,East,Furniture,Phones,3800.83,1143.27,8
+ORD-1282,2021-10-10,Akhil Reddy,East,Technology,Chairs,725.8,418.53,9
+ORD-1283,2021-10-11,John Mathew,South,Technology,Phones,4147.73,215.6,6
+ORD-1284,2021-10-12,Akhil Reddy,South,Technology,Chairs,3931.94,488.42,5
+ORD-1285,2021-10-13,Priya Sharma,West,Technology,Binders,3572.85,1156.5,9
+ORD-1286,2021-10-14,John Mathew,South,Office Supplies,Chairs,277.19,170.42,9
+ORD-1287,2021-10-15,Priya Sharma,Central,Office Supplies,Chairs,1585.33,-152.48,1
+ORD-1288,2021-10-16,Sneha Patel,South,Furniture,Accessories,1389.25,924.03,3
+ORD-1289,2021-10-17,John Mathew,Central,Furniture,Tables,1864.67,1151.96,9
+ORD-1290,2021-10-18,Sneha Patel,West,Furniture,Tables,529.45,-298.73,2
+ORD-1291,2021-10-19,Akhil Reddy,West,Technology,Binders,4691.09,-20.25,4
+ORD-1292,2021-10-20,Akhil Reddy,West,Technology,Binders,2813.63,-216.06,4
+ORD-1293,2021-10-21,John Mathew,West,Office Supplies,Tables,1597.07,195.88,2
+ORD-1294,2021-10-22,John Mathew,West,Technology,Accessories,2045.21,400.7,3
+ORD-1295,2021-10-23,Priya Sharma,Central,Technology,Tables,2291.29,997.65,3
+ORD-1296,2021-10-24,Priya Sharma,Central,Technology,Accessories,3042.91,802.3,1
+ORD-1297,2021-10-25,Sneha Patel,West,Furniture,Binders,2626.83,741.86,6
+ORD-1298,2021-10-26,John Mathew,South,Furniture,Phones,4605.02,204.75,8
+ORD-1299,2021-10-27,Akhil Reddy,East,Office Supplies,Binders,2535.12,1182.9,3
+ORD-1300,2021-10-28,Priya Sharma,West,Technology,Binders,4961.57,442.57,5
+ORD-1301,2021-10-29,Priya Sharma,South,Technology,Chairs,4271.98,1458.21,1
+ORD-1302,2021-10-30,Akhil Reddy,East,Office Supplies,Chairs,1121.7,768.28,7
+ORD-1303,2021-10-31,Priya Sharma,West,Technology,Chairs,4659.92,-247.47,1
+ORD-1304,2021-11-01,Sneha Patel,West,Technology,Chairs,670.2,852.36,9
+ORD-1305,2021-11-02,John Mathew,Central,Furniture,Accessories,4105.5,150.21,8
+ORD-1306,2021-11-03,Akhil Reddy,East,Office Supplies,Tables,1965.05,872.65,7
+ORD-1307,2021-11-04,John Mathew,East,Office Supplies,Phones,4402.07,-360.72,7
+ORD-1308,2021-11-05,Priya Sharma,South,Office Supplies,Binders,4353.48,-150.24,5
+ORD-1309,2021-11-06,Priya Sharma,Central,Office Supplies,Accessories,4049.03,1211.47,5
+ORD-1310,2021-11-07,Akhil Reddy,Central,Furniture,Phones,3971.15,-45.64,5
+ORD-1311,2021-11-08,Sneha Patel,Central,Furniture,Accessories,1592.93,1174.08,1
+ORD-1312,2021-11-09,Ravi Kumar,Central,Technology,Accessories,496.5,58.55,8
+ORD-1313,2021-11-10,Akhil Reddy,East,Technology,Binders,2074.6,785.76,1
+ORD-1314,2021-11-11,Ravi Kumar,East,Technology,Tables,950.27,888.3,4
+ORD-1315,2021-11-12,Ravi Kumar,West,Technology,Chairs,3505.26,525.31,9
+ORD-1316,2021-11-13,Sneha Patel,West,Furniture,Tables,1795.89,110.62,9
+ORD-1317,2021-11-14,Ravi Kumar,Central,Office Supplies,Binders,4880.49,-74.71,5
+ORD-1318,2021-11-15,Ravi Kumar,Central,Furniture,Binders,3240.76,-433.62,4
+ORD-1319,2021-11-16,Sneha Patel,Central,Technology,Binders,4130.15,107.89,3
+ORD-1320,2021-11-17,Ravi Kumar,West,Furniture,Phones,749.37,806.33,3
+ORD-1321,2021-11-18,Ravi Kumar,South,Office Supplies,Tables,4323.87,1376.61,5
+ORD-1322,2021-11-19,Ravi Kumar,South,Office Supplies,Tables,4621.51,1242.41,1
+ORD-1323,2021-11-20,Akhil Reddy,West,Furniture,Accessories,2486.6,1032.13,5
+ORD-1324,2021-11-21,Akhil Reddy,West,Furniture,Accessories,3070.64,1076.89,6
+ORD-1325,2021-11-22,Akhil Reddy,West,Furniture,Accessories,3847.57,829.97,7
+ORD-1326,2021-11-23,Sneha Patel,West,Technology,Binders,956.71,20.57,9
+ORD-1327,2021-11-24,Priya Sharma,West,Furniture,Tables,2562.57,1314.39,3
+ORD-1328,2021-11-25,Ravi Kumar,West,Furniture,Binders,2053.45,841.46,2
+ORD-1329,2021-11-26,Ravi Kumar,Central,Furniture,Phones,817.23,620.88,3
+ORD-1330,2021-11-27,Sneha Patel,Central,Office Supplies,Accessories,1900.92,-278.02,9
+ORD-1331,2021-11-28,Ravi Kumar,Central,Office Supplies,Binders,434.04,394.11,7
+ORD-1332,2021-11-29,Akhil Reddy,Central,Technology,Binders,226.48,420.72,9
+ORD-1333,2021-11-30,Priya Sharma,West,Technology,Phones,762.31,1229.13,2
+ORD-1334,2021-12-01,John Mathew,South,Office Supplies,Chairs,4819.26,593.3,5
+ORD-1335,2021-12-02,Ravi Kumar,East,Office Supplies,Tables,2792.69,260.8,4
+ORD-1336,2021-12-03,Akhil Reddy,West,Office Supplies,Chairs,4832.53,1453.6,2
+ORD-1337,2021-12-04,John Mathew,East,Furniture,Accessories,2219.24,-278.56,9
+ORD-1338,2021-12-05,Priya Sharma,South,Furniture,Binders,1627.9,345.1,9
+ORD-1339,2021-12-06,John Mathew,Central,Office Supplies,Phones,2580.1,-415.95,6
+ORD-1340,2021-12-07,Akhil Reddy,South,Furniture,Phones,2253.61,979.81,6
+ORD-1341,2021-12-08,John Mathew,West,Furniture,Tables,617.76,1336.15,8
+ORD-1342,2021-12-09,Sneha Patel,Central,Technology,Chairs,3240.05,60.07,6
+ORD-1343,2021-12-10,John Mathew,West,Office Supplies,Tables,1158.59,1216.68,1
+ORD-1344,2021-12-11,Ravi Kumar,Central,Office Supplies,Binders,3135.98,84.44,4
+ORD-1345,2021-12-12,Ravi Kumar,East,Furniture,Tables,3285.99,1321.54,7
+ORD-1346,2021-12-13,Sneha Patel,East,Office Supplies,Phones,844.92,1007.92,2
+ORD-1347,2021-12-14,Akhil Reddy,East,Technology,Phones,400.61,1109.81,9
+ORD-1348,2021-12-15,Ravi Kumar,South,Technology,Accessories,3925.73,-463.99,8
+ORD-1349,2021-12-16,Priya Sharma,West,Technology,Accessories,2353.02,1425.62,8
+ORD-1350,2021-12-17,Ravi Kumar,South,Office Supplies,Binders,385.0,953.34,7
+ORD-1351,2021-12-18,Ravi Kumar,East,Office Supplies,Chairs,4974.84,109.5,4
+ORD-1352,2021-12-19,Akhil Reddy,West,Office Supplies,Tables,383.12,1158.79,2
+ORD-1353,2021-12-20,John Mathew,East,Office Supplies,Binders,3505.67,63.04,3
+ORD-1354,2021-12-21,Ravi Kumar,South,Office Supplies,Accessories,4920.03,1245.51,6
+ORD-1355,2021-12-22,Sneha Patel,South,Technology,Tables,1271.98,-274.84,5
+ORD-1356,2021-12-23,John Mathew,South,Furniture,Accessories,797.02,907.37,8
+ORD-1357,2021-12-24,Priya Sharma,East,Technology,Tables,694.79,581.4,6
+ORD-1358,2021-12-25,Akhil Reddy,West,Office Supplies,Chairs,1586.05,-306.93,6
+ORD-1359,2021-12-26,Priya Sharma,West,Technology,Binders,595.12,-16.21,1
+ORD-1360,2021-12-27,John Mathew,East,Office Supplies,Tables,3491.59,-475.19,4
+ORD-1361,2021-12-28,John Mathew,West,Office Supplies,Phones,405.23,437.54,5
+ORD-1362,2021-12-29,John Mathew,East,Technology,Phones,2596.17,102.53,3
+ORD-1363,2021-12-30,Priya Sharma,West,Office Supplies,Tables,4983.81,696.71,9
+ORD-1364,2021-12-31,John Mathew,Central,Furniture,Tables,4088.45,94.48,1
+ORD-1365,2022-01-01,Priya Sharma,Central,Office Supplies,Tables,3114.58,99.84,6
+ORD-1366,2022-01-02,John Mathew,South,Furniture,Phones,1600.64,986.39,6
+ORD-1367,2022-01-03,Sneha Patel,Central,Furniture,Phones,3157.09,-403.71,5
+ORD-1368,2022-01-04,John Mathew,Central,Office Supplies,Tables,2682.5,1305.79,5
+ORD-1369,2022-01-05,Priya Sharma,Central,Technology,Accessories,2187.81,1204.53,5
+ORD-1370,2022-01-06,Ravi Kumar,East,Furniture,Accessories,740.48,835.61,6
+ORD-1371,2022-01-07,John Mathew,Central,Technology,Chairs,4444.36,686.44,8
+ORD-1372,2022-01-08,Ravi Kumar,Central,Furniture,Binders,2303.94,1284.6,2
+ORD-1373,2022-01-09,Sneha Patel,South,Office Supplies,Accessories,1053.65,-129.34,6
+ORD-1374,2022-01-10,Akhil Reddy,Central,Office Supplies,Phones,1902.02,-342.06,1
+ORD-1375,2022-01-11,Sneha Patel,Central,Furniture,Accessories,2129.24,-20.98,4
+ORD-1376,2022-01-12,John Mathew,West,Office Supplies,Chairs,4154.94,1089.16,3
+ORD-1377,2022-01-13,Ravi Kumar,South,Furniture,Chairs,3694.71,-430.66,9
+ORD-1378,2022-01-14,Ravi Kumar,South,Office Supplies,Binders,3869.59,665.61,3
+ORD-1379,2022-01-15,Priya Sharma,South,Technology,Accessories,154.05,1490.88,6
+ORD-1380,2022-01-16,Ravi Kumar,South,Office Supplies,Phones,2139.15,1211.39,1
+ORD-1381,2022-01-17,Priya Sharma,South,Technology,Phones,2458.59,542.89,6
+ORD-1382,2022-01-18,Akhil Reddy,South,Office Supplies,Tables,194.04,-372.72,4
+ORD-1383,2022-01-19,John Mathew,East,Technology,Phones,1373.08,1162.75,8
+ORD-1384,2022-01-20,Priya Sharma,Central,Office Supplies,Binders,3825.42,697.96,9
+ORD-1385,2022-01-21,Akhil Reddy,South,Technology,Binders,771.84,-270.13,4
+ORD-1386,2022-01-22,Ravi Kumar,Central,Furniture,Phones,2723.02,-312.29,6
+ORD-1387,2022-01-23,Ravi Kumar,Central,Furniture,Phones,1154.49,1319.25,1
+ORD-1388,2022-01-24,Akhil Reddy,East,Technology,Tables,159.39,838.4,4
+ORD-1389,2022-01-25,Ravi Kumar,South,Office Supplies,Phones,1281.89,1158.57,7
+ORD-1390,2022-01-26,Akhil Reddy,West,Technology,Tables,4881.78,1257.96,1
+ORD-1391,2022-01-27,Priya Sharma,East,Office Supplies,Tables,4027.53,643.54,8
+ORD-1392,2022-01-28,Priya Sharma,West,Furniture,Phones,4801.93,534.89,6
+ORD-1393,2022-01-29,Akhil Reddy,Central,Office Supplies,Chairs,2490.48,360.85,5
+ORD-1394,2022-01-30,Priya Sharma,Central,Furniture,Chairs,637.71,133.89,9
+ORD-1395,2022-01-31,Priya Sharma,East,Office Supplies,Tables,2785.0,369.19,2
+ORD-1396,2022-02-01,Priya Sharma,East,Office Supplies,Phones,2326.45,1047.76,5
+ORD-1397,2022-02-02,Sneha Patel,West,Office Supplies,Chairs,4237.35,703.85,6
+ORD-1398,2022-02-03,John Mathew,South,Technology,Phones,580.6,1285.05,7
+ORD-1399,2022-02-04,Ravi Kumar,West,Technology,Phones,2492.38,386.76,5
+ORD-1400,2022-02-05,Sneha Patel,East,Furniture,Phones,835.24,714.18,9
+ORD-1401,2022-02-06,Priya Sharma,West,Furniture,Accessories,1690.91,762.62,1
+ORD-1402,2022-02-07,Akhil Reddy,East,Technology,Phones,3713.05,683.39,7
+ORD-1403,2022-02-08,Priya Sharma,West,Furniture,Accessories,2432.49,905.27,7
+ORD-1404,2022-02-09,John Mathew,East,Technology,Tables,1941.85,-25.13,4
+ORD-1405,2022-02-10,Priya Sharma,East,Office Supplies,Chairs,2032.93,524.73,9
+ORD-1406,2022-02-11,Akhil Reddy,East,Furniture,Chairs,2351.29,-291.55,5
+ORD-1407,2022-02-12,John Mathew,South,Furniture,Chairs,3946.58,269.02,4
+ORD-1408,2022-02-13,Priya Sharma,West,Technology,Chairs,4471.21,475.33,7
+ORD-1409,2022-02-14,John Mathew,West,Furniture,Chairs,4781.14,804.45,4
+ORD-1410,2022-02-15,Ravi Kumar,West,Furniture,Chairs,3955.83,1401.06,3
+ORD-1411,2022-02-16,Ravi Kumar,East,Office Supplies,Chairs,1645.49,701.3,9
+ORD-1412,2022-02-17,Priya Sharma,West,Furniture,Tables,3471.86,987.19,8
+ORD-1413,2022-02-18,John Mathew,West,Office Supplies,Phones,2244.26,512.53,1
+ORD-1414,2022-02-19,Akhil Reddy,East,Technology,Binders,1347.89,768.21,7
+ORD-1415,2022-02-20,Priya Sharma,Central,Furniture,Accessories,4220.27,-358.14,9
+ORD-1416,2022-02-21,Ravi Kumar,East,Office Supplies,Binders,288.29,8.78,8
+ORD-1417,2022-02-22,Ravi Kumar,West,Technology,Binders,4518.63,223.71,8
+ORD-1418,2022-02-23,Priya Sharma,East,Furniture,Phones,2361.24,444.99,6
+ORD-1419,2022-02-24,John Mathew,Central,Technology,Phones,3222.29,-408.7,4
+ORD-1420,2022-02-25,Ravi Kumar,East,Furniture,Phones,3330.83,-219.95,8
+ORD-1421,2022-02-26,John Mathew,West,Technology,Chairs,4486.08,53.63,3
+ORD-1422,2022-02-27,Ravi Kumar,Central,Technology,Tables,3219.68,1443.07,9
+ORD-1423,2022-02-28,Ravi Kumar,South,Office Supplies,Chairs,3108.27,162.69,2
+ORD-1424,2022-03-01,Sneha Patel,West,Technology,Tables,426.59,464.08,2
+ORD-1425,2022-03-02,Ravi Kumar,Central,Furniture,Tables,2640.2,-107.8,7
+ORD-1426,2022-03-03,Akhil Reddy,Central,Furniture,Binders,835.83,721.56,4
+ORD-1427,2022-03-04,Priya Sharma,South,Office Supplies,Binders,3713.43,61.37,8
+ORD-1428,2022-03-05,Priya Sharma,East,Furniture,Tables,2609.89,-86.01,9
+ORD-1429,2022-03-06,John Mathew,East,Furniture,Tables,3433.12,533.15,7
+ORD-1430,2022-03-07,Ravi Kumar,West,Furniture,Chairs,304.2,-488.99,5
+ORD-1431,2022-03-08,Akhil Reddy,South,Technology,Chairs,515.48,-484.67,8
+ORD-1432,2022-03-09,John Mathew,East,Technology,Binders,3609.98,-61.86,4
+ORD-1433,2022-03-10,Sneha Patel,South,Furniture,Phones,453.21,-426.56,2
+ORD-1434,2022-03-11,John Mathew,East,Office Supplies,Tables,449.16,-283.95,6
+ORD-1435,2022-03-12,John Mathew,Central,Technology,Chairs,159.33,177.72,9
+ORD-1436,2022-03-13,Ravi Kumar,East,Office Supplies,Binders,4786.86,1105.17,1
+ORD-1437,2022-03-14,Sneha Patel,South,Furniture,Chairs,3713.79,644.1,7
+ORD-1438,2022-03-15,John Mathew,Central,Furniture,Tables,1830.93,525.34,9
+ORD-1439,2022-03-16,Akhil Reddy,Central,Technology,Tables,1553.02,86.98,9
+ORD-1440,2022-03-17,Akhil Reddy,Central,Furniture,Accessories,1813.55,1363.51,3
+ORD-1441,2022-03-18,Priya Sharma,South,Technology,Phones,3895.8,294.03,5
+ORD-1442,2022-03-19,Sneha Patel,West,Furniture,Accessories,3340.72,-325.81,8
+ORD-1443,2022-03-20,Sneha Patel,West,Furniture,Binders,1007.46,734.13,8
+ORD-1444,2022-03-21,Priya Sharma,West,Technology,Chairs,953.14,-272.32,4
+ORD-1445,2022-03-22,John Mathew,South,Technology,Binders,582.14,190.45,1
+ORD-1446,2022-03-23,Sneha Patel,Central,Technology,Tables,3335.48,514.82,1
+ORD-1447,2022-03-24,Akhil Reddy,West,Furniture,Accessories,3845.43,1248.45,4
+ORD-1448,2022-03-25,Akhil Reddy,South,Furniture,Accessories,1398.73,487.09,6
+ORD-1449,2022-03-26,Ravi Kumar,West,Office Supplies,Accessories,202.63,904.52,8
+ORD-1450,2022-03-27,Sneha Patel,East,Technology,Binders,502.64,1485.63,6
+ORD-1451,2022-03-28,John Mathew,West,Furniture,Tables,4842.51,-237.02,9
+ORD-1452,2022-03-29,Priya Sharma,West,Furniture,Chairs,1547.68,49.46,9
+ORD-1453,2022-03-30,Priya Sharma,Central,Technology,Chairs,3869.19,289.15,2
+ORD-1454,2022-03-31,John Mathew,South,Office Supplies,Binders,3160.85,343.66,1
+ORD-1455,2022-04-01,Ravi Kumar,Central,Technology,Accessories,1971.5,322.04,2
+ORD-1456,2022-04-02,Priya Sharma,Central,Office Supplies,Phones,1107.87,1315.22,5
+ORD-1457,2022-04-03,Sneha Patel,Central,Furniture,Binders,694.79,928.07,4
+ORD-1458,2022-04-04,Ravi Kumar,Central,Office Supplies,Binders,3113.56,715.81,4
+ORD-1459,2022-04-05,Sneha Patel,Central,Furniture,Tables,3895.71,118.75,9
+ORD-1460,2022-04-06,Akhil Reddy,West,Technology,Chairs,3255.13,1147.58,8
+ORD-1461,2022-04-07,Ravi Kumar,Central,Technology,Binders,2698.48,1410.12,6
+ORD-1462,2022-04-08,Priya Sharma,Central,Technology,Binders,305.56,1142.4,1
+ORD-1463,2022-04-09,Ravi Kumar,South,Office Supplies,Accessories,4845.6,-496.87,2
+ORD-1464,2022-04-10,Ravi Kumar,East,Furniture,Accessories,4013.7,772.8,6
+ORD-1465,2022-04-11,Ravi Kumar,West,Technology,Phones,1534.83,-397.73,2
+ORD-1466,2022-04-12,Ravi Kumar,West,Technology,Tables,4901.85,15.21,5
+ORD-1467,2022-04-13,Sneha Patel,West,Furniture,Phones,3049.22,-380.95,5
+ORD-1468,2022-04-14,Akhil Reddy,Central,Technology,Accessories,2953.87,707.59,6
+ORD-1469,2022-04-15,John Mathew,Central,Furniture,Chairs,3765.56,873.18,6
+ORD-1470,2022-04-16,Ravi Kumar,Central,Furniture,Accessories,4077.67,-271.02,6
+ORD-1471,2022-04-17,Priya Sharma,South,Furniture,Tables,3316.75,267.68,2
+ORD-1472,2022-04-18,Ravi Kumar,East,Furniture,Accessories,727.67,412.47,3
+ORD-1473,2022-04-19,Priya Sharma,Central,Furniture,Tables,1757.51,238.11,6
+ORD-1474,2022-04-20,Sneha Patel,East,Office Supplies,Tables,4647.61,-257.95,8
+ORD-1475,2022-04-21,Priya Sharma,South,Technology,Tables,1200.62,337.9,1
+ORD-1476,2022-04-22,John Mathew,West,Office Supplies,Tables,1923.62,1002.36,1
+ORD-1477,2022-04-23,Akhil Reddy,Central,Technology,Tables,2217.18,-357.98,2
+ORD-1478,2022-04-24,Priya Sharma,East,Office Supplies,Chairs,2253.08,-339.64,6
+ORD-1479,2022-04-25,Priya Sharma,East,Furniture,Phones,3103.4,209.54,9
+ORD-1480,2022-04-26,Akhil Reddy,Central,Technology,Binders,4721.07,1383.45,4
+ORD-1481,2022-04-27,John Mathew,West,Technology,Phones,1279.39,837.15,3
+ORD-1482,2022-04-28,Ravi Kumar,West,Office Supplies,Tables,695.36,857.34,8
+ORD-1483,2022-04-29,Priya Sharma,West,Office Supplies,Chairs,1067.61,223.84,9
+ORD-1484,2022-04-30,Akhil Reddy,South,Technology,Accessories,4445.93,687.32,5
+ORD-1485,2022-05-01,Sneha Patel,East,Office Supplies,Chairs,3264.47,-479.74,9
+ORD-1486,2022-05-02,Akhil Reddy,East,Office Supplies,Tables,1500.94,772.19,2
+ORD-1487,2022-05-03,Sneha Patel,East,Office Supplies,Chairs,4098.14,1326.57,3
+ORD-1488,2022-05-04,John Mathew,South,Furniture,Chairs,4320.71,725.15,7
+ORD-1489,2022-05-05,Ravi Kumar,East,Furniture,Tables,4247.92,1247.4,7
+ORD-1490,2022-05-06,Akhil Reddy,South,Office Supplies,Chairs,4602.74,947.95,6
+ORD-1491,2022-05-07,Priya Sharma,West,Office Supplies,Binders,1335.98,-258.88,6
+ORD-1492,2022-05-08,John Mathew,Central,Furniture,Binders,3799.71,1304.91,2
+ORD-1493,2022-05-09,Akhil Reddy,East,Furniture,Chairs,2356.64,-367.11,6
+ORD-1494,2022-05-10,Priya Sharma,East,Technology,Accessories,4225.79,567.93,4
+ORD-1495,2022-05-11,Akhil Reddy,West,Technology,Tables,3669.6,-215.73,3
+ORD-1496,2022-05-12,Sneha Patel,Central,Furniture,Binders,3904.59,-476.59,2
+ORD-1497,2022-05-13,Akhil Reddy,South,Office Supplies,Accessories,3315.19,344.07,1
+ORD-1498,2022-05-14,Akhil Reddy,Central,Office Supplies,Chairs,969.4,90.08,5
+ORD-1499,2022-05-15,Akhil Reddy,West,Office Supplies,Accessories,2770.63,472.0,2
